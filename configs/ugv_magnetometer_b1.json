@@ -1,0 +1,50 @@
+{
+  "source": "MagPIE2 Robot_Dataset/Magnetometer Calibration/CSV_Files",
+  "status": "Independent estimates, limited tilt coverage. Not author coefficients.",
+  "convention": "m_corrected = R_to_B1 @ M @ (m_raw - bias), column vectors. M includes scale.",
+  "scale_assumed_uT": 52.2789,
+  "scale_note": "WLK normalization only, not a UGV reference measurement",
+  "boards": {
+    "B1": {
+      "bias": [
+        0.8431932839654932,
+        3.4881847672745065,
+        -7.026781544140469
+      ],
+      "M": [
+        [
+          1.1133439214104246,
+          0.004563270817986042,
+          -0.002641662720544068
+        ],
+        [
+          0.004563270817986048,
+          1.165386347248679,
+          -0.004967034333655945
+        ],
+        [
+          -0.002641662720544056,
+          -0.004967034333655945,
+          1.1763181408970398
+        ]
+      ],
+      "R_to_B1": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}
